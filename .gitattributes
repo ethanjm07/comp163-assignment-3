@@ -1,2 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+student_name = "Ethan Mitchell"
+current_gpa = 3.8
+study_hours = int(30)
+social_points = int(40)
+stress_level = int(80)
+
+print(f"Welcome {student_name}\n"
+      f"Your current GPA: {current_gpa}\n"
+      f"Your Study Hours: {study_hours}\n"
+      f"Your Social Points: {social_points}\n"
+      f"Your Stress level: {stress_level}")
