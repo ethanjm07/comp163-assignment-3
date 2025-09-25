@@ -11,3 +11,35 @@ print(f"Welcome {student_name}\n"
       f"Your Study Hours: {study_hours}\n"
       f"Your Social Points: {social_points}\n"
       f"Your Stress level: {stress_level}")
+
+
+print("Choose your course load.")
+print("(A): Light (12 credits)")
+print("(B): Standard (15 credits)")
+print("(C): Heavy (18 credits)")
+
+choice = input()
+
+if choice == "A" or choice == "a":
+    if current_gpa <= 3.8:
+        study_hours += 10
+        stress_level += 5
+    else:
+        study_hours -= 10
+        stress_level -= 5
+elif choice == "B" or choice == "b":
+    if current_gpa <= 3.5:
+        study_hours += 10
+        stress_level += 5
+    else:
+        study_hours -= 10
+        stress_level -= 5
+elif choice == "C" or choice == "c":
+    if current_gpa <= 3.3:
+        study_hours += 10
+        stress_level += 5
+    else:
+        study_hours -= 10
+        stress_level -= 5
+else:
+    print("Invalid input.")
