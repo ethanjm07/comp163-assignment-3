@@ -43,3 +43,52 @@ elif choice == "C" or choice == "c":
         stress_level -= 5
 else:
     print("Invalid input.")
+
+
+study_options = ["Programming", "Math", "English", "History"]
+
+print("Choose a study option.")
+print(study_options[0])
+print(study_options[1])
+print(study_options[2])
+print(study_options[3])
+
+study_choice = input()
+
+if study_choice not in study_options:
+    print("invalid choice")
+
+if study_choice in study_options:
+    if study_choice == study_options[0] and current_gpa >= 3.5:
+        social_points -= 10
+        current_gpa += 0.2
+        print(f"You focused more on {study_choice}. Your GPA went up but social points went down.")
+    elif study_choice == study_options[0] and current_gpa < 3.5:
+        social_points += 10
+        current_gpa -= 0.2
+        print(f"You need to study more on {study_choice}. Your social points went up but your GPA went down.")
+    elif study_choice == study_options[1] and current_gpa >= 3.5:
+        social_points -= 15
+        current_gpa += 0.4
+        print(f"You focused more on {study_choice}. Your GPA went up but social points went down.")
+    elif study_choice == study_options[1] and current_gpa < 3.5:
+        social_points += 15
+        current_gpa -= 0.4
+        print(f"You need to study more on {study_choice}. Your social points went up but your GPA went down.")
+    elif study_choice == study_options[2] and current_gpa >= 3.5:
+        social_points -= 5
+        current_gpa += 0.1
+        print(f"You focused more on {study_choice}. Your GPA went up but social points went down.")
+    elif study_choice == study_options[2] and current_gpa < 3.5:
+        social_points += 5
+        current_gpa -= 0.1
+        print(f"You need to study more on {study_choice}. Your social points went up but your GPA went down.")
+    elif study_choice == study_options[3] and current_gpa >= 3.5:
+        social_points -= 20
+        current_gpa += 0.5
+        print(f"You focused more on {study_choice}. Your GPA went up but social points went down.")
+    elif study_choice == study_options[3] and current_gpa < 3.5:
+        social_points += 20
+        current_gpa -= 0.5
+        print(f"You need to study more on {study_choice}. Your social points went up but your GPA went down.")
+
